@@ -1,0 +1,27 @@
+{
+  "v": 1,
+  "generated_at": "2026-12-12T10:42:06.547Z",
+  "shards": {
+    "zh": {
+      "count": 118,
+      "items": 52734
+    },
+    "en": {
+      "count": 1606,
+      "items": 722556
+    }
+  },
+  "latest": {
+    "zh": {
+      "items": 385
+    },
+    "en": {
+      "items": 600
+    }
+  },
+  "vec": {
+    "model": "multilingual-e5-small",
+    "dims": 384,
+    "bits": 4
+  }
+}
